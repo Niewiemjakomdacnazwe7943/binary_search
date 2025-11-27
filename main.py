@@ -12,8 +12,13 @@ def binary_search(number_list, x):
     return -1
 
 
-numbers_list = [3, 4, 7, 9, 11, 15,18 ,23, 31, 69]
-searched_number = 3
+numbers_list = [3, 4, 7, 9, 11, 15, 18, 23, 31, 69]
+searched_number = input("Wprowadź liczbę: ").strip()
+try:
+    searched_number = int(searched_number)
+except ValueError:
+    print("Nie wprowadziłeś liczby!")
+    exit(1)
 index = binary_search(numbers_list, searched_number)
 if index == -1:
     print("Nie ma takiej liczby w liście")
