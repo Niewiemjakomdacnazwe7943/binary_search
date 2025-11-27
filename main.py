@@ -13,7 +13,8 @@ def binary_search(number_list, x):
 
 
 numbers_list = [3, 4, 7, 9, 11, 15,18 ,23, 31, 69]
-index = binary_search(numbers_list, 3)
+searched_number = 3
+index = binary_search(numbers_list, searched_number)
 if index == -1:
     print("Nie ma takiej liczby w liście")
 else:
