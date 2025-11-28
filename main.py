@@ -1,14 +1,14 @@
 def binary_search(number_list, x):
-    start = 0
-    end = len(number_list) - 1
-    while start <= end:
-        center = start + (end - start) // 2 # Dzielenie przez z zaokrągleniem w dół (math.floor)
-        if number_list[center] == x:
-            return center
-        elif number_list[center] < x:
-            start = center + 1
+    search_space_start = 0
+    search_space_end = len(number_list) - 1
+    while search_space_start <= search_space_end:
+        search_space_center = search_space_start + (search_space_end - search_space_start) // 2 # Dzielenie przez z zaokrągleniem w dół (math.floor)
+        if number_list[search_space_center] == x:
+            return search_space_center
+        elif number_list[search_space_center] < x:
+            search_space_start = search_space_center + 1
         else:
-            end = center - 1
+            search_space_end = search_space_center - 1
     return -1
 
 
@@ -23,4 +23,4 @@ index = binary_search(numbers_list, searched_number)
 if index == -1:
     print("Nie ma takiej liczby w liście")
 else:
-    print(f"Znaleziono liczbę {3} na indeksie {index}")
+    print(f"Znaleziono liczbę {searched_number} na indeksie {index}")
